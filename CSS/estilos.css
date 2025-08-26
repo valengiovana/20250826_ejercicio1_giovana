@@ -1,0 +1,36 @@
+body {
+    background-color: antiquewhite;
+    text-align: center;
+}
+h1{
+    background-color: rgb(148, 194, 223);
+    text-transform:uppercase;
+    color: rgb(0, 24, 50);
+}
+ h2{
+    background-color:rgb(197, 224, 233);
+    color: rgb(5, 29, 85);
+    text-transform:capitalize;
+ }
+ h3{
+    color: rgb(6, 48, 143);
+    text-decoration: underline;
+ }
+ strong{
+    color: orange;
+ }
+
+ #enunciado_1{
+background-color: rgba(255, 123, 0, 0.1);
+color: rgb(218, 141, 0);
+ }
+ p{
+    background-color: rgba(177, 219, 252, 0.263);
+ }
+ #enunciado_2{
+    background-color: rgb(18, 116, 202);
+    color: white;
+ }
+ em {
+    color: rgb(117, 127, 179);
+ }
